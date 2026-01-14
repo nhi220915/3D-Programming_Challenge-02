@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Home Design App - Thiết Kế Phòng Khách 3D</title>
+    <meta name="description" content="Ứng dụng thiết kế phòng khách 3D với THREE.js - Tùy chỉnh nội thất và màu sắc theo ý muốn" />
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+    
+    <div id="ui-container">
+      <div id="furniture-panel" class="panel">
+        <h3>Nội Thất</h3>
+        
+        <label for="sofa-type">Loại Sofa:</label>
+        <select id="sofa-type" class="furniture-select">
+          <option value="standard">Sofa 3 Chỗ</option>
+          <option value="loveseat">Sofa 2 Chỗ</option>
+          <option value="corner">Sofa Góc (L)</option>
+        </select>
+        <button id="add-sofa" class="btn">➕ Thêm Sofa</button>
+
+        <label for="table-type">Loại Bàn:</label>
+        <select id="table-type" class="furniture-select">
+          <option value="coffee">Bàn Café</option>
+          <option value="dining">Bàn Ăn</option>
+          <option value="side">Bàn Nhỏ</option>
+        </select>
+        <button id="add-table" class="btn">➕ Thêm Bàn</button>
+
+        <label for="chair-type">Loại Ghế:</label>
+        <select id="chair-type" class="furniture-select">
+          <option value="dining">Ghế Ăn</option>
+          <option value="armchair">Ghế Bành</option>
+          <option value="stool">Ghế Đẩu</option>
+        </select>
+        <button id="add-chair" class="btn">➕ Thêm Ghế</button>
+
+        <button id="remove-selected" class="btn btn-danger">🗑️ Xóa</button>
+      </div>
+
+      <div id="material-panel" class="panel">
+        <h3>Tùy Chỉnh</h3>
+        <label for="color-picker">Màu sắc:</label>
+        <input type="color" id="color-picker" value="#8B4513" />
+        <button id="reset-room" class="btn btn-warning">🔄 Reset Phòng</button>
+      </div>
+
+      <div id="info-panel" class="panel">
+        <h3>Thông Tin</h3>
+        <p id="selected-info">Chọn nội thất để xem chi tiết</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
